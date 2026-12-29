@@ -1,0 +1,3 @@
+#pragma once
+#define PROJECT_SSID "ESP32-Multimedia"
+#define PROJECT_PASSWORD "CHANGE_BEFORE_FLASHING"

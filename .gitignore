@@ -1,0 +1,7 @@
+.DS_Store
+**/LocalConfig.h
+build/
+*.bin
+*.elf
+*.map
+*.log
